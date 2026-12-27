@@ -1,3 +1,5 @@
+![Ekran görüntüsü](ekran.png)
+
 # AKE Kumanda (Ücretsiz Sürüm)
 
 Otomatik kumanda ve güç devresi simülatörü. Pardus / Linux için, Türkçe.
